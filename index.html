@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>My spotifer (Tailwind)</title>
+</head>
+
+<body>
+    <div class="bg-gradient-to-tr bg-purple-300 to-gray-600 fixed inset-0 -z-10"></div>
+    <div class="text-white p-4 h-120vh w-full flex flex-col pb-100">
+        <!-- Head! -->
+        <div class="flex flex-col items-center gap-y-4">
+            <h1 class="text-2xl m-2">My spotifer</h1>
+            <img class="w-[100px] rounded-full" src="https://picsum.photos/200" alt="profile">
+            <button class="mt-4 bg-slate-500 px-4 py-1.5 rounded-3xl">Edit profile</button>
+        </div>
+
+        <div class="flex justify-around pt-8">
+            <div class="flex flex-col items-center text-xs">
+                <p>23</p>
+                <p>PLAYLISTS</p>
+            </div>
+            <div class="flex flex-col items-center text-xs">
+                <p>67</p>
+                <p>FOLLOWERS</p>
+            </div>
+            <div class="flex flex-col items-center text-xs">
+                <p>48</p>
+                <p>FOLLOWING</p>
+            </div>
+        </div>
+
+
+        <!-- Playlists -->
+
+        <h1 class="text-xl font-bold pt-6">Playlists</h1>
+
+        <div class="flex items-center my-2 pt-4">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/200" alt="Album">
+
+            <div class="w-full ml-2">
+                <p>Album name</p>
+                <p class="text-xs">100 likes</p>
+            </div>
+
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="flex items-center my-2">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/200" alt="Album">
+
+            <div class="w-full ml-2">
+                <p>Album name</p>
+                <p class="text-xs">100 likes</p>
+            </div>
+
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="flex items-center my-2">
+            <img class="w-[40px] rounded-md" src="https://picsum.photos/200" alt="Album">
+
+            <div class="w-full ml-2">
+                <p>Album name</p>
+                <p class="text-xs">100 likes</p>
+            </div>
+
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="flex items-center my-2">
+            <p class="text-lg w-full">See all playlists</p>
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+
+
+        <!-- footer -->
+
+    </div>
+    <div
+        class="flex justify-around bg-black/30 backdrop-blur-md border-white/20 bottom-0 w-full fixed p-2 text-white text-sm">
+        <div class="flex items-center flex-col text-md">
+            <i class="fa-solid fa-house"></i>
+            <p>Home</p>
+        </div>
+        <div class="flex items-center flex-col text-md">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Search</p>
+        </div>
+        <div class="flex items-center flex-col text-md">
+            <i class="fa-solid fa-book-open"></i>
+            <p>Your Library</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
